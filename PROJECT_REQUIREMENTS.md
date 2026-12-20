@@ -3,8 +3,8 @@
 ## Problem Statement
 
 Develop a console-based AI Chat Application using Java and LangChain4j that allows
-users to interact with a Large Language Model (LLM). The application accepts
-questions from users, sends them to the LLM, and displays the generated responses.
+users to interact with a Large Language Model (LLM). The application should accept
+questions from users, send them to the LLM, and display the generated responses.
 
 ## Requirements
 
